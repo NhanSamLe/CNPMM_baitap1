@@ -1,22 +1,30 @@
-import logo from './logo.svg';
+import localStorageImage from './image/lol.jpg';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
+        <img src={localStorageImage} className="logo" alt="Avatar" />
         <p>
-          Edit <code>src/App.js</code> and save to reload.
+          Họ và tên : Lê Đào Nhân Sâm
         </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        <p>
+          Lớp : 22110ST01
+        </p>
+        <p>
+          Khoa : Công nghệ thông tin
+        </p>
+        <p>
+          Giới tính : Nam
+        </p>
+        <p>
+          Địa chỉ : 123 Đường ABC, Quận 1, TP.HCM
+        </p>
+        <p>
+          Sở thích : Chơi game, đọc sách, du lịch
+        </p>
+        
       </header>
     </div>
   );
